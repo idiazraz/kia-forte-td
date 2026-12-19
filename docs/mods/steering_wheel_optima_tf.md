@@ -109,7 +109,7 @@ Wire Side (back view, looking where wires enter, latch/clip UP):
 2. Install and torque the center steering nut to 35–45 Nm (factory spec, Forte TD service manual, Steering System).
 3. Plug in the top 12-pin steering wheel sub-harness plug until it clicks.
 4. Plug in the 2-pin airbag squib connector and push the locking tab completely down until it clicks.
-5. Press the K5 airbag module firmly into the wheel until all retaining clips snap home.
+5. Press the K5 airbag module firmly into the wheel until all retaining clips snap home. If the airbag is held by bolts instead of clips, fit **new** mounting bolts and torque them to 8–10 Nm (factory spec, Forte TD service manual, Restraint section).
 
 ---
 

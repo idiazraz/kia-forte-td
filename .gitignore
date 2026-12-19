@@ -16,9 +16,8 @@ logs/
 
 # Separate projects & large/redundant local assets
 AutoKaki/
+# third-party SketchUp model, not ours to share
 /assets/forte-render/forte.glb
-/assets/forte-render/forte_rear34L.png
-/assets/forte-render/*.py
 
 # Copyrighted factory manuals, PDFs & large archives
 *.zip

@@ -26,12 +26,8 @@ A curated list of custom retrofits, CAN-bus hacks, automation, and electronics b
 
 ## ⚡ 2. Transmission & Steering Wheel Enhancements
 
-### A. Functional Optima TF Paddle Shifters to Shifter Gate
-- **Concept:** Wire the Optima TF wheel's paddle shifters into the Forte TD's transmission control.
-- **Execution:**
-  - Route Clock Spring Pin 7 (GND), Pin 9 (Up Shift), Pin 10 (Down Shift) from the Optima wheel down the steering column harness.
-  - Tap into the Forte's center console Sport-Mode shifter gate (`M28` connector / microswitches).
-  - *Result:* Full manual paddle shifting while keeping hands glued to the steering wheel!
+### A. Functional Optima TF Paddle Shifters (done)
+- Built and tested by re-pinning the 12-pin clock spring connector. See [mods/steering_wheel_optima_tf.md](mods/steering_wheel_optima_tf.md).
 
 ### B. OEM Button Hijacker (Accessory Trigger)
 - **Concept:** The Optima TF wheel has buttons like **Active ECO**, **MUTE**, or **VOICE**. If unused or unmapped by your stereo, tap that button circuit to trigger custom hardware!
