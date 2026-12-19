@@ -1,0 +1,41 @@
+# OS & editor
+.DS_Store
+*.swp
+*.pyc
+__pycache__/
+build/
+dist/
+.pio/
+
+# Personal, local notes & logs
+rio-payment-plan.html
+NOTES.md
+ui.xml
+.impeccable/
+logs/
+
+# Separate projects & heavy/offloaded local assets
+AutoKaki/
+assets/
+
+# Copyrighted factory manuals, PDFs & large archives
+*.zip
+workshop-manual/
+drive-download-*/
+
+# Android binaries, signing keys, build outputs & nested upstream clone
+*.apk
+*.idsig
+*.keystore
+*.dex
+headunit-apps/*/out/
+headunit-apps/open-headunit/
+headunit-apps/install-hur.sh
+
+# Device-specific head unit backups & dumps (keep reusable scripts tracked)
+headunit-backup/hur-4.0.0-beta2/
+headunit-backup/packages_*.txt
+headunit-backup/properties.txt
+headunit-backup/settings_*.txt
+headunit-backup/vendor_build.prop.bak
+headunit-backup/audio_effects.conf.orig

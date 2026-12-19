@@ -1,0 +1,8 @@
+service forte_tune /system/bin/sh /vendor/bin/forte_tune.sh
+    user root
+    seclabel u:r:cmd_services:s0
+    disabled
+    oneshot
+
+on property:sys.boot_completed=1
+    start forte_tune
