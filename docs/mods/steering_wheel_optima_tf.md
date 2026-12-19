@@ -106,7 +106,7 @@ Wire Side (back view, looking where wires enter, latch/clip UP):
 ### Phase 3: Mounting the K5 Steering Wheel & Airbag
 
 1. Feed the airbag and 12-pin plugs through the K5 wheel opening and slide the wheel onto the spline aligned with your 12 o'clock mark.
-2. Install and torque the center steering nut (~40–50 Nm).
+2. Install and torque the center steering nut to 35–45 Nm (factory spec, Forte TD service manual, Steering System).
 3. Plug in the top 12-pin steering wheel sub-harness plug until it clicks.
 4. Plug in the 2-pin airbag squib connector and push the locking tab completely down until it clicks.
 5. Press the K5 airbag module firmly into the wheel until all retaining clips snap home.
