@@ -21,7 +21,7 @@ Third-party sellers (eManualOnline, eBay) sell copies of TD manuals; their legit
 | 2.0L / 2.4L Theta II engine manuals | US | Engine, ECM, timing chain, fuel, transaxle | Reference |
 | 1.6L CRDi diesel supplement | Export | Diesel only, not sold in Malaysia | Not used |
 | 2010 Forte owner's manual | Export | Dimensions, tyres, capacities | README dimensions, fuel tank, wheel nut torque |
-| Cerato (TD) 2011 wiring diagram | Export | Full electrical, including clock spring `M02-R` | Steering wheel pinout |
+| Cerato (TD) 2011 wiring diagram | Export | Full electrical, including clock spring `M02-R` | Steering wheel pinout, [fuses.md](fuses.md), [pinouts/audio_and_obd.md](pinouts/audio_and_obd.md) |
 | Optima (TF) 2011 wiring diagram | Export | Full electrical, including clock spring `M01-R` | Steering wheel pinout |
 
 ## Gaps

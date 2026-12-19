@@ -83,6 +83,9 @@ Covers the full 12-pin `AMP_025_12F_W` pinout comparison (`M02-R` vs `M01-R`), O
 
 These files are reference material and future ideas, separate from the tested hardware above:
 
+- **[docs/service_specs.md](docs/service_specs.md):** Factory torques (steering, airbag, suspension, brakes), tyre pressures, fluids and capacities.
+- **[docs/fuses.md](docs/fuses.md):** Every fuse in the dash, engine room and EMS boxes, with 1.6L and 2.0L differences.
+- **[docs/pinouts/audio_and_obd.md](docs/pinouts/audio_and_obd.md):** Factory audio connectors (power, speakers, steering wheel remote, AUX) and the OBD-II port, with wire colours.
 - **[docs/factory_manuals.md](docs/factory_manuals.md):** Where to get the official Kia workshop manuals and wiring diagrams (not stored here, they are Kia's copyright), what each one covers, and which spec in this repo came from which manual.
 - **[docs/diy_ecu_remapping_guide.md](docs/diy_ecu_remapping_guide.md):** Reference workflow for reading, editing, and flashing 1.6L Gamma (Bosch M7.9.8 / ME17.9.11/12) ECUs with Tactrix Openport 2.0, PCMFlash, and TunerPro. No tune binaries included.
 - **[docs/projects_roadmap.md](docs/projects_roadmap.md):** Unbuilt concepts for future work (ESP32 C-CAN vent OLED gauge, progressive shift light, unused steering wheel button triggers, ambient lighting).
@@ -98,19 +101,31 @@ Clone or load this repository into ChatGPT, Claude, Codex, Cursor, or Antigravit
 ```text
 .
 ├── AGENTS.md
+├── LICENSE
 ├── README.md
 ├── assets/
 │   └── forte-render/
 │       ├── forte_front34.png
-│       └── forte_hero.png
+│       ├── forte_hero.png
+│       ├── forte_rear34L.png
+│       ├── mods.py
+│       └── render.py
 ├── docs/
 │   ├── diy_ecu_remapping_guide.md
 │   ├── factory_manuals.md
+│   ├── fuses.md
 │   ├── mods/
 │   │   └── steering_wheel_optima_tf.md
-│   └── projects_roadmap.md
+│   ├── pinouts/
+│   │   └── audio_and_obd.md
+│   ├── projects_roadmap.md
+│   └── service_specs.md
 ```
 
 ## Safety
 
 - **SRS Airbag Safety:** Always disconnect the negative battery terminal and wait 10 to 15 minutes before unplugging any airbag connector. Verify model year and regional differences (such as US dual-stage airbags vs Malaysian single-stage `M62`) against your factory wiring diagram.
+
+## Licence
+
+Docs and renders: CC BY 4.0. Code: MIT. See [LICENSE](LICENSE).
