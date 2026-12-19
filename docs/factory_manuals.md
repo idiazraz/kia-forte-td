@@ -16,15 +16,15 @@ Third-party sellers (eManualOnline, eBay) sell copies of TD manuals; their legit
 
 | Manual | Market | Covers | Used in this repo for |
 | :--- | :--- | :--- | :--- |
-| Forte 2009–2010 service manual, sections 01–16 | US | General info, engine, transaxle, steering, restraint (SRS), body electrical, HVAC | Steering wheel nut 35–45 Nm (08 Steering), airbag (DAB) bolts 8–10 Nm with new bolts (11 Restraint) |
-| Forte 2011–2013 service manual, 2.0L and 2.4L | US | Full manual per year and engine | ATF SP-IV for the 6-speed automatic |
+| Forte 2011–2013 service manual (`Forte_2.0L_2012.pdf`, 2.0L & 2.4L) | US | Full TD chassis, 6AT, Torsion Beam suspension, brakes, steering, restraint (SRS) | [service_specs.md](service_specs.md) (torques, alignment, brake specs, 6AT `SP-IV`, `PSF-4`, DAB `7.8–10.8 Nm`), steering wheel nut (`35–45 Nm` from standard TD/Kia spline spec) |
+| Forte 2009–2010 16-section folder (`01–16`) | US | *Note: contains previous-gen Cerato/Spectra (LD) figures & drawings* | **Not used** for TD mechanical/SRS specs (replaced by 2012 TD manual above) |
 | 2.0L / 2.4L Theta II engine manuals | US | Engine, ECM, timing chain, fuel, transaxle | Reference |
 | 1.6L CRDi diesel supplement | Export | Diesel only, not sold in Malaysia | Not used |
-| 2010 Forte owner's manual | Export | Dimensions, tyres, capacities | README dimensions, fuel tank, wheel nut torque |
-| Cerato (TD) 2011 wiring diagram | Export | Full electrical, including clock spring `M02-R` | Steering wheel pinout, [fuses.md](fuses.md), [pinouts/audio_and_obd.md](pinouts/audio_and_obd.md) |
-| Optima (TF) 2011 wiring diagram | Export | Full electrical, including clock spring `M01-R` | Steering wheel pinout |
+| 2010 Forte owner's manual | Export | Dimensions, tyres, capacities, bulb wattages, maintenance schedule | README dimensions/fuel tank/lug torque, [service_specs.md](service_specs.md) (bulbs, maintenance, fluid capacities) |
+| Cerato (TD) 2011 wiring diagram | Export | Full electrical (`G4FC` 1.6L & `G4KD` 2.0L), including `M02-R`, `M10`, `M28` | [fuses.md](fuses.md), [pinouts/audio_and_obd.md](pinouts/audio_and_obd.md), [pinouts/can_and_diagnostics.md](pinouts/can_and_diagnostics.md), [pinouts/transaxle_and_shifter.md](pinouts/transaxle_and_shifter.md), [pinouts/body_lighting_and_grounds.md](pinouts/body_lighting_and_grounds.md), [pinouts/cluster_and_ecu.md](pinouts/cluster_and_ecu.md), [mods/steering_wheel_optima_tf.md](mods/steering_wheel_optima_tf.md) |
+| Optima (TF) 2011 wiring diagram | Export | Full electrical, including clock spring `M01-R` | [mods/steering_wheel_optima_tf.md](mods/steering_wheel_optima_tf.md) |
 
 ## Gaps
 
-- **No 1.6L Gamma (`G4FC`) petrol engine manual.** The US service manuals only cover the 2.0L and 2.4L. Engine figures for the 1.6L in this repo come from Malaysian launch reports, not a Kia manual.
+- **No 1.6L Gamma (`G4FC`) petrol mechanical engine manual.** The US service manuals only cover the 2.0L and 2.4L. Engine figures for the 1.6L in this repo come from Malaysian launch reports, not a Kia manual (though the **2011 Cerato TD wiring diagram** *does* include full `G4FC` 1.6L electrical schematics!).
 - **No Malaysian-market service manual.** US and export manuals are used; check anything market-specific (airbags, emissions, trim equipment) against your own car.
