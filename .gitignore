@@ -14,9 +14,11 @@ ui.xml
 .impeccable/
 logs/
 
-# Separate projects & heavy/offloaded local assets
+# Separate projects & large/redundant local assets
 AutoKaki/
-assets/
+/assets/forte-render/forte.glb
+/assets/forte-render/forte_rear34L.png
+/assets/forte-render/*.py
 
 # Copyrighted factory manuals, PDFs & large archives
 *.zip
