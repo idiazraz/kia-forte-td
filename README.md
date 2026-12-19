@@ -75,6 +75,7 @@ Dimensions and capacities come from the 2010 Forte owner's manual (export market
 
 - **Status:** Tested on car and verified against factory 2011 Forte TD and 2011 Optima TF wiring diagrams.
 - **Guide:** [docs/mods/steering_wheel_optima_tf.md](docs/mods/steering_wheel_optima_tf.md)
+- **Printable PDF (original vector diagrams):** [docs/mods/Kia_Optima_K5_Steering_Wheel_Install_Guide_Forte_TD.pdf](docs/mods/Kia_Optima_K5_Steering_Wheel_Install_Guide_Forte_TD.pdf)
 - **Original Forum Thread:** [ForteForums Guide](https://www.forteforums.com/threads/guide-installing-kia-optima-steering-wheel-on-forte-lx-ex-and-enabling-paddle-shift.112364/)
 
 Covers the full 12-pin `AMP_025_12F_W` pinout comparison (`M02-R` vs `M01-R`), Option A (re-pinning 5 wires on the car harness without pulling the steering wheel) vs Option B (re-pinning the wheel sub-harness), 2.0L cruise pin clearance notes, and duplicate Green (`0.3G`) / Black (`0.3B`) wire warnings.
@@ -83,9 +84,13 @@ Covers the full 12-pin `AMP_025_12F_W` pinout comparison (`M02-R` vs `M01-R`), O
 
 These files are reference material and future ideas, separate from the tested hardware above:
 
-- **[docs/service_specs.md](docs/service_specs.md):** Factory torques (steering, airbag, suspension, brakes), tyre pressures, fluids and capacities.
+- **[docs/service_specs.md](docs/service_specs.md):** Factory torques (steering, airbag, Torsion Beam suspension, brakes, 6AT), alignment, tyre pressures, fluids, bulb wattages, and maintenance intervals.
 - **[docs/fuses.md](docs/fuses.md):** Every fuse in the dash, engine room and EMS boxes, with 1.6L and 2.0L differences.
 - **[docs/pinouts/audio_and_obd.md](docs/pinouts/audio_and_obd.md):** Factory audio connectors (power, speakers, steering wheel remote, AUX) and the OBD-II port, with wire colours.
+- **[docs/pinouts/can_and_diagnostics.md](docs/pinouts/can_and_diagnostics.md):** C-CAN (500 kbps bus, `JM02`, `120 Ω` termination), CAN-2, Body K-Line (`JM04`), and `4P Out` vehicle speed signal (`JM05`).
+- **[docs/pinouts/transaxle_and_shifter.md](docs/pinouts/transaxle_and_shifter.md):** 1.6L (`CGGAT`) & 2.0L (`CHGAT`) 6AT, Sport Mode / Shiftronic (`M28`) & paddle shift wiring, `M80` lever illumination, and Shift Lock.
+- **[docs/pinouts/body_lighting_and_grounds.md](docs/pinouts/body_lighting_and_grounds.md):** Chassis ground points (`SD130`), reverse/back-up lamp trigger (`SD926`), illumination, stop switch, horn, door locks, and folding mirrors.
+- **[docs/pinouts/cluster_and_ecu.md](docs/pinouts/cluster_and_ecu.md):** Instrument cluster (`M01-A1/A2/B1`), MDPS/EPS (`M49`/`M49R`), and 1.6L `G4FC` (`CGG-K`) / 2.0L `G4KD` (`CHG-A`/`CHG-K`) ECM terminals.
 - **[docs/factory_manuals.md](docs/factory_manuals.md):** Where to get the official Kia workshop manuals and wiring diagrams (not stored here, they are Kia's copyright), what each one covers, and which spec in this repo came from which manual.
 - **[docs/diy_ecu_remapping_guide.md](docs/diy_ecu_remapping_guide.md):** Reference workflow for reading, editing, and flashing 1.6L Gamma (Bosch M7.9.8 / ME17.9.11/12) ECUs with Tactrix Openport 2.0, PCMFlash, and TunerPro. No tune binaries included.
 - **[docs/projects_roadmap.md](docs/projects_roadmap.md):** Unbuilt concepts for future work (ESP32 C-CAN vent OLED gauge, progressive shift light, unused steering wheel button triggers, ambient lighting).
@@ -115,9 +120,14 @@ Clone or load this repository into ChatGPT, Claude, Codex, Cursor, or Antigravit
 │   ├── factory_manuals.md
 │   ├── fuses.md
 │   ├── mods/
+│   │   ├── Kia_Optima_K5_Steering_Wheel_Install_Guide_Forte_TD.pdf
 │   │   └── steering_wheel_optima_tf.md
 │   ├── pinouts/
-│   │   └── audio_and_obd.md
+│   │   ├── audio_and_obd.md
+│   │   ├── body_lighting_and_grounds.md
+│   │   ├── can_and_diagnostics.md
+│   │   ├── cluster_and_ecu.md
+│   │   └── transaxle_and_shifter.md
 │   ├── projects_roadmap.md
 │   └── service_specs.md
 ```
