@@ -38,7 +38,7 @@ Format is `<size in mm²><Color>` or `<size><Base>/<Stripe>` (example: `0.3Gr/O`
 | Path | Status | What it contains |
 | :--- | :--- | :--- |
 | `docs/mods/steering_wheel_optima_tf.md` | Verified on car & OEM wiring diagrams | Kia Optima / K5 (TF) steering wheel & paddle shifter retrofit, 12-pin `AMP_025_12F_W` clock spring pinout (`M02-R` vs `M01-R`), Option A & Option B |
-| `docs/mods/Kia_Optima_K5_Steering_Wheel_Install_Guide_Forte_TD.pdf` | 100% original vector diagrams | Print-ready 6-page A4 installation & re-pinning guide (zero copyrighted OEM raster images) |
+| `docs/mods/Kia_Optima_K5_Steering_Wheel_Install_Guide_Forte_TD.pdf` | From 2012 Forte TD manual & OEM wiring | Print-ready 6-page A4 installation & re-pinning guide (2012 Forte TD figures + custom wiring diagrams) |
 | `docs/service_specs.md` | From 2012 TD service manual & 2010 owner's manual | Torques (Torsion Beam rear, TD brakes, 6AT `SP-IV`, `PSF-4`, DAB `7.8–10.8 Nm`), alignment, bulbs, maintenance; 1.6L mechanical gaps marked |
 | `docs/fuses.md` | From Kia 2011 TD wiring diagram | Dash, engine room and EMS fuse tables, `G4FC` vs `G4KD` |
 | `docs/pinouts/audio_and_obd.md` | From Kia 2011 TD wiring diagram | Factory audio connectors `M54-A/B/C1/C2`, OBD `M10` with SAE mapping |

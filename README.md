@@ -75,7 +75,7 @@ Dimensions and capacities come from the 2010 Forte owner's manual (export market
 
 - **Status:** Tested on car and verified against factory 2011 Forte TD and 2011 Optima TF wiring diagrams.
 - **Guide:** [docs/mods/steering_wheel_optima_tf.md](docs/mods/steering_wheel_optima_tf.md)
-- **Printable PDF (original vector diagrams):** [docs/mods/Kia_Optima_K5_Steering_Wheel_Install_Guide_Forte_TD.pdf](docs/mods/Kia_Optima_K5_Steering_Wheel_Install_Guide_Forte_TD.pdf)
+- **Printable PDF (with 2012 Forte TD figures & wiring diagrams):** [docs/mods/Kia_Optima_K5_Steering_Wheel_Install_Guide_Forte_TD.pdf](docs/mods/Kia_Optima_K5_Steering_Wheel_Install_Guide_Forte_TD.pdf)
 - **Original Forum Thread:** [ForteForums Guide](https://www.forteforums.com/threads/guide-installing-kia-optima-steering-wheel-on-forte-lx-ex-and-enabling-paddle-shift.112364/)
 
 Covers the full 12-pin `AMP_025_12F_W` pinout comparison (`M02-R` vs `M01-R`), Option A (re-pinning 5 wires on the car harness without pulling the steering wheel) vs Option B (re-pinning the wheel sub-harness), 2.0L cruise pin clearance notes, and duplicate Green (`0.3G`) / Black (`0.3B`) wire warnings.
