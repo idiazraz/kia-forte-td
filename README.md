@@ -59,9 +59,9 @@ The 1.6 output figures differ between the 2009 and 2011 launch reports; Naza sta
 | Wheelbase | 2,650 mm | 2,650 mm |
 | Fuel tank | 52 L | 52 L |
 | Wheel nut torque | 88–107 Nm | 88–107 Nm |
-| Automatic transaxle fluid | SP-III | SP-III |
+| Automatic transaxle fluid | 4AT (2009): SP-III. 6AT (2011+): SP-IV | 6AT: SP-IV |
 
-Dimensions and capacities come from the 2010 Forte owner's manual (export market). Malaysian cars share the body, but kerb weight was not published in the Malaysian launch material, so it is left out.
+Dimensions and capacities come from the 2010 Forte owner's manual (export market); the SP-IV spec for the 6AT is from the 2011 Forte service manual. Malaysian cars share the body, but kerb weight was not published in the Malaysian launch material, so it is left out.
 
 **Sources:** [paultan.org, Nov 2009 launch](https://paultan.org/2009/11/25/kia-forte-officially-launched-at-the-pavilion-kl/), [paultan.org, Nov 2009 review](https://paultan.org/2009/11/25/kia-forte-here-in-malaysia-amazing-value-for-money/), [MyCen, Naza press release](https://www.mycen.com.my/buzz/251109_new_naza_kia_forte.html), [paultan.org, Mar 2011 6-speed and Koup launch](https://paultan.org/2011/03/03/kia-forte-koup-launched-rm115k-updated-forte-sedan-also-officially-introduced/), [Autoworld, Mar 2011](http://autoworld.com.my/news/2011/03/03/Naza-Kia-officially-launches-Forte-6-Speed-and-Forte-Koup/), [paultan.org, Koup review](https://paultan.org/2012/04/08/kia-forte-koup-full-test-drive-review/), [auto-data.net, Forte TD 2.0 (engine code)](https://www.auto-data.net/en/kia-forte-i-td-2.0-156hp-automatic-4-speed-49978).
 
