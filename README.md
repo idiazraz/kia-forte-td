@@ -83,6 +83,7 @@ Covers the full 12-pin `AMP_025_12F_W` pinout comparison (`M02-R` vs `M01-R`), O
 
 These files are reference material and future ideas, separate from the tested hardware above:
 
+- **[docs/factory_manuals.md](docs/factory_manuals.md):** Where to get the official Kia workshop manuals and wiring diagrams (not stored here, they are Kia's copyright), what each one covers, and which spec in this repo came from which manual.
 - **[docs/diy_ecu_remapping_guide.md](docs/diy_ecu_remapping_guide.md):** Reference workflow for reading, editing, and flashing 1.6L Gamma (Bosch M7.9.8 / ME17.9.11/12) ECUs with Tactrix Openport 2.0, PCMFlash, and TunerPro. No tune binaries included.
 - **[docs/projects_roadmap.md](docs/projects_roadmap.md):** Unbuilt concepts for future work (ESP32 C-CAN vent OLED gauge, progressive shift light, unused steering wheel button triggers, ambient lighting).
 
@@ -104,6 +105,7 @@ Clone or load this repository into ChatGPT, Claude, Codex, Cursor, or Antigravit
 │       └── forte_hero.png
 ├── docs/
 │   ├── diy_ecu_remapping_guide.md
+│   ├── factory_manuals.md
 │   ├── mods/
 │   │   └── steering_wheel_optima_tf.md
 │   └── projects_roadmap.md

@@ -12,6 +12,7 @@ Use this file as the ground-truth index when helping a Kia Forte / Cerato (TD) o
 | Path | Status | What it contains |
 | :--- | :--- | :--- |
 | `docs/mods/steering_wheel_optima_tf.md` | Verified on car & OEM wiring diagrams | Kia Optima / K5 (TF) steering wheel & paddle shifter retrofit, 12-pin `AMP_025_12F_W` clock spring pinout (`M02-R` vs `M01-R`), Option A (car harness) & Option B (wheel harness) |
+| `docs/factory_manuals.md` | Index | Where to get official Kia manuals and wiring diagrams, what each covers, gaps (no 1.6L Gamma engine manual) |
 | `docs/diy_ecu_remapping_guide.md` | Reference workflow | 1.6L Gamma (Bosch M7.9.8 / ME17.9.11/12) read/edit/flash workflow; no tune binaries included |
 | `docs/projects_roadmap.md` | Unbuilt concepts | Ideas for future CAN-bus gauges, shift lights, button hijacking, ambient lighting |
 
