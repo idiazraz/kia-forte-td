@@ -9,7 +9,7 @@ SRC=src; APK=forte-audio.apk
 [ -n "$MOCK" ] && SRC="src ../mock" && APK=forte-audio-mock.apk
 rm -rf out && mkdir -p out/classes
 $BT/aapt2 link -I $JAR --manifest AndroidManifest.xml -o out/base.apk
-javac --release 8 -cp $JAR -d out/classes $(find $SRC -name '*.java') 2>&1 | grep -v -i warning || true
+javac -nowarn --release 8 -cp $JAR -d out/classes $(find $SRC -name '*.java')  # ponytail: no pipe, so a compile error stops the build
 $BT/d8 --min-api 26 --lib $JAR --output out $(find out/classes -name '*.class')
 (cd out && cp base.apk unsigned.apk && zip -q unsigned.apk classes.dex)
 $BT/zipalign -f 4 out/unsigned.apk out/aligned.apk
